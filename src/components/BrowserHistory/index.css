@@ -1,0 +1,121 @@
+/* Write your CSS here */
+.bgc {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto';
+}
+
+.head {
+  background-color: #3367d6;
+  width: 100vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.himg {
+  height: 40%;
+  margin-left: 50px;
+}
+
+.sc {
+  background-color: #2850a7;
+  display: flex;
+  border: 1px solid #6697ff;
+  padding: 0px;
+  margin-right: 50px;
+}
+
+.simg {
+  height: 50px;
+  padding: 10px;
+  border-right: 1px solid #6697ff;
+}
+
+.input {
+  width: 30vw;
+  padding: 10px;
+  font-size: 20px;
+  color: #ffffff;
+  border: 0px solid;
+  outline: none;
+  background-color: transparent;
+}
+
+.con {
+  background-color: #f8fafc;
+  padding: 10px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.cont {
+  background-color: #f8fafc;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 0px solid;
+  border-radius: 20px;
+  box-shadow: 0px 4px 16px 0px #64748b;
+  width: 80%;
+}
+
+.conta {
+  background-color: transparent;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 0px solid;
+  border-radius: 20px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.cnt {
+  background-color: transparent;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 0px solid;
+  border-radius: 20px;
+}
+
+.time {
+  font-size: 15px;
+  color: #475569;
+  font-weight: bold;
+  margin-right: 30px;
+}
+
+.limg {
+  height: 25px;
+  margin-right: 10px;
+}
+
+.mp {
+  font-size: 15px;
+  color: #000000;
+  margin-right: 10px;
+}
+
+.dp {
+  font-size: 15px;
+  color: #64748b;
+}
+
+.del {
+  height: 25px;
+}
+
+.bp {
+  font-size: 30px;
+  color: #475569;
+}
